@@ -1,0 +1,34 @@
+# virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# datasets
+public/transactions/
+public/dayend_balance/
+public/*.parquet
+public/*.csv
+
+# output files
+submission.csv
+predictions.csv
+
+# model/output files
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# environment variables
+.env
+.env.local
+
+# logs
+*.log
